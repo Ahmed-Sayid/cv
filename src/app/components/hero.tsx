@@ -4,7 +4,7 @@ export default function Hero() {
   return (
     <div className="flex flex-col items-center justify-center h-120 pt-20 mt-6 bg-[#FFEAEA] text-[#C5B0CD]">
       <Image
-        src="/me.jpg"
+        src="/me-ahmed.jpg"
         alt="Profilebild"
         width={150}
         height={150}
